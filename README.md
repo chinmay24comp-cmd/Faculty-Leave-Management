@@ -9,7 +9,7 @@
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-AI-red?style=flat-square&logo=google)](https://ai.google.dev/gemini-api)
 
 ## 🎓 Academic Details
-- **Course:** Natural Language Processing (NLP)
+- **Course:** Natural Language Processing 
 - **Class:** Semester VI (Third Year Engineering)
 - **College:** Pillai College of Engineering , You can learn more about the college by visiting the official website of Pillai College of Engineering. https://www.pce.ac.in/
 
